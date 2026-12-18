@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open-Source Dog Coat Sizing, Ease &amp; Print Calibration Formulas</title>
+  <meta name="description" content="Anatomical breed measurement ratios, sewing ease standards, Velcro overlap math, and 1:1 A4/Letter &amp; ISO A0 Projector calibration specs for custom dog coats." />
+  <style>
+    :root { --bg: #fcf9f4; --card: #ffffff; --ink: #262120; --muted: #665b56; --accent: #c96846; --sage: #4a6b5c; --line: #e8dfd3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 920px; margin: 0 auto; padding: 40px 20px 72px; }
+    h1, h2 { line-height: 1.25; margin-top: 0; }
+    .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin-bottom: 8px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; margin: 24px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    input, select { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; font-size: 15px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+    th { background: #f3ece2; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .pill { display: inline-block; padding: 8px 14px; border-radius: 999px; background: #f3ece2; color: var(--ink); font-size: 13px; }
+    .result { background: #f4f8f6; border: 1px solid #d8e2dc; border-radius: 14px; padding: 16px; margin-top: 16px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">MIT Open-Source Sewing Engineering Reference</div>
+    <h1>Dog Coat Sizing, Ease &amp; 1:1 Print Calibration Formulas</h1>
+    <p>
+      Standard S/M/L pet apparel charts grade everything from a single chest or weight number—leaving long-backed Dachshunds exposed at the腰/hips, choking barrel-chested French Bulldogs, and twisting sideways on deep-chested Greyhounds. This open reference documents the 4-measurement drafting ratios used in
+      <a href="https://dogclothespattern.com/">DogCoatPatternMaker</a>.
+    </p>
+
+    <div class="card">
+      <h2>Interactive Ease, Velcro Overlap &amp; Proportion Tester</h2>
+      <div class="grid">
+        <div><label for="neck">Neck Girth (mm)</label><input id="neck" type="number" value="300" /></div>
+        <div><label for="chest">Deepest Chest (mm)</label><input id="chest" type="number" value="440" /></div>
+        <div><label for="back">Back Length (mm)</label><input id="back" type="number" value="430" /></div>
+        <div><label for="drop">Belly Drop (mm)</label><input id="drop" type="number" value="145" /></div>
+      </div>
+      <div id="out" class="result"></div>
+      <div class="pill-row">
+        <a class="pill" href="https://dogclothespattern.com/tools/dog-coat-size-calculator">Full Online Size &amp; Yardage Calculator →</a>
+        <a class="pill" href="https://dogclothespattern.com/patterns-pdf/projector-dog-coat-sewing-pattern-pdf">ISO A0 Projector PDF Specs →</a>
+        <a class="pill" href="https://dogclothespattern.com/patterns-pdf/dog-surgery-recovery-suit-pattern-pdf">Post-Surgery Recovery Suit Drafting →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>11-Breed Anatomical Proportion Baselines</h2>
+      <table>
+        <thead>
+          <tr><th>Breed Profile</th><th>Neck</th><th>Chest</th><th>Back</th><th>Belly Drop</th><th>1:1 Pattern Reference</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Dachshund (Standard)</td><td>300 mm</td><td>440 mm</td><td>430 mm</td><td>145 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/dachshund-coat-sewing-pattern-pdf">Dachshund Long-Back Coat</a></td></tr>
+          <tr><td>French Bulldog</td><td>410 mm</td><td>570 mm</td><td>330 mm</td><td>185 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/french-bulldog-jacket-pattern-pdf">Frenchie Barrel-Chest Jacket</a></td></tr>
+          <tr><td>Pembroke Welsh Corgi</td><td>400 mm</td><td>600 mm</td><td>450 mm</td><td>180 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/corgi-coat-sewing-pattern-pdf">Corgi Wrap Coat</a></td></tr>
+          <tr><td>Greyhound</td><td>380 mm</td><td>770 mm</td><td>660 mm</td><td>295 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/greyhound-coat-pattern-pdf">Greyhound Deep-Brisket Coat</a></td></tr>
+          <tr><td>Whippet</td><td>330 mm</td><td>630 mm</td><td>510 mm</td><td>240 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/whippet-coat-sewing-pattern-pdf">Whippet Contoured Coat</a></td></tr>
+          <tr><td>Golden Retriever / Lab</td><td>490 mm</td><td>810 mm</td><td>640 mm</td><td>280 mm</td><td><a href="https://dogclothespattern.com/patterns-pdf/golden-retriever-coat-pattern-pdf">Large Double-Coat Winter Jacket</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <script type="module">
+    import { calculateDogCoatDraftMetrics } from "./index.mjs";
+    const ids = ["neck", "chest", "back", "drop"];
+    function update() {
+      const [neckGirthMm, chestGirthMm, backLengthMm, bellyDropMm] = ids.map(id => Number(document.getElementById(id).value) || 0);
+      const r = calculateDogCoatDraftMetrics({ neckGirthMm, chestGirthMm, backLengthMm, bellyDropMm });
+      document.getElementById("out").innerHTML =
+        `<strong>Detected Silhouette:</strong> ${r.proportionProfile} (Back/Chest ratio: <code>${r.backToChestRatio}</code>)<br>` +
+        `<strong>Finished Chest (with 55mm winter ease):</strong> ${r.finishedChestMm} mm · <strong>Min Velcro Overlap:</strong> ${r.velcroOverlapMm} mm · <strong>Dorsal Leash Slit Offset:</strong> ${r.leashSlitOffsetMm} mm from collar base · <strong>Est. 44" Outer Yardage:</strong> ${r.estimatedOuterYards44In} yd`;
+    }
+    ids.forEach(id => document.getElementById(id).addEventListener("input", update));
+    update();
+  </script>
+</body>
+</html>
